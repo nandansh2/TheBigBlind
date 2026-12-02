@@ -33,7 +33,7 @@ const EVENTS = [
   { code: "FRH", sub: "Founders Room, Hyderabad", dateLines: ["05", "09", "26"], metaLabel: "Curated room", metaValue: "Early stage", suit: "diamond", variant: "ember", href: "https://lnkd.in/p/gySqUWzs" },
   { code: "FRB", sub: "Founders Room, Bengaluru", dateLines: ["10", "10", "26"], metaLabel: "Incubex HSR", metaValue: "Early stage", suit: "diamond", variant: "paper", href: "https://lnkd.in/p/gQArg_dd" },
   { code: "FR2", sub: "Founders Room, Hyd 02", dateLines: ["24", "10", "26"], metaLabel: "Curated room", metaValue: "Early stage", suit: "diamond", variant: "ember", href: "https://lnkd.in/p/gRivSuXk" },
-  { code: "GOA", sub: "Founders Room, Goa yacht", dateLines: ["21", "11", "26"], metaLabel: "Yacht edition", metaValue: "Upcoming", suit: "heart", variant: "blind", href: "https://lnkd.in/p/gjCaM3na" },
+  { code: "GOA", sub: "Founders Room, Goa yacht", dateLines: ["21", "11", "26"], metaLabel: "Yacht edition", metaValue: "Upcoming", suit: "heart", variant: "blind", href: "https://www.linkedin.com/feed/update/urn:li:activity:7532055158571118592" },
 ] as const;
 
 // Advisors. Names, firms, confirmed LinkedIn profiles and headshots (user-provided).
@@ -239,10 +239,9 @@ export default function HomePage() {
         <MediaTile
           href={SITE.youtube}
           ratio="16x9"
-          imgStyle={{
-            background:
-              "radial-gradient(40% 60% at 25% 30%, var(--blind) 0%, rgba(242,34,77,0) 70%), linear-gradient(120deg, var(--ember-deep) 0%, var(--ember) 50%, #17120f 100%)",
-          }}
+          className="podcast-tile"
+          img="/podcast-thumb.jpg"
+          alt="The Big Blind Podcast — latest episode"
           headChip={<Chip tone="glass">Podcast</Chip>}
           title="The Big Blind Podcast"
           desc="Founders and investors, in conversation. Watch on YouTube."

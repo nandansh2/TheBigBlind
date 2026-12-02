@@ -349,3 +349,10 @@
 /* ---------- Skip link ---------- */
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; }
 .skip-link:focus { left: var(--space-4); top: var(--space-4); padding: var(--space-2) var(--space-4); border-radius: var(--radius-sm); background: var(--ink); color: var(--table); font: 500 13px/1 var(--font-sans); }
+
+/* ---------- Podcast media tile: heavier scrim so the caption wins over busy episode art ---------- */
+.tbb-media.podcast-tile::after {
+  background:
+    linear-gradient(0deg, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.5) 46%, rgba(0,0,0,0.28) 74%, rgba(0,0,0,0.12) 100%),
+    linear-gradient(90deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.12) 55%, rgba(0,0,0,0) 100%);
+}
